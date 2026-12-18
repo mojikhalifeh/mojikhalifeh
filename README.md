@@ -8,7 +8,7 @@ I build machine learning models that are accurate **and** explainable, across cr
 - 🧠 **NLP & LLMs:** fine-tuning Transformers (BERT), Persian named entity recognition and relation extraction, steering LLMs with prompt engineering
 - 📊 **Statistics & explainable AI:** hypothesis testing, statistical modelling, SHAP
 - ⚙️ **Engineering:** big data pipelines (Spark, Hadoop, Hive, NiFi, Kafka) and production APIs (FastAPI)
-- 🎓 MSc in Artificial Intelligence · BSc ranked 1st in cohort · IEEE publication
+- 🎓 MSc in Artificial Intelligence
 
 ### 🔬 Featured projects
 
