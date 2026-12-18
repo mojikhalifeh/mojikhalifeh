@@ -45,7 +45,7 @@ I build machine learning models that are accurate **and** explainable, across cr
 - **ML & DL:** scikit-learn · XGBoost · PyTorch · TensorFlow · Hugging Face Transformers · statsmodels · SHAP
 - **LLMs & apps:** prompt engineering · LLM APIs (OpenAI-compatible / Groq) · Gradio · FastAPI
 - **Big data:** Apache Spark (PySpark) · Hadoop · Hive · NiFi · Kafka · Ambari
-- **Data & BI:** SQL Server · MongoDB · Neo4j · Power BI · pandas · NumPy
+- **Data & BI:** SQL Server · MongoDB · Neo4j · Power BI
 
 ### ⛰️ Outside work
 
