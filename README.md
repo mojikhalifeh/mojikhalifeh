@@ -41,8 +41,8 @@ I build machine learning models that are accurate **and** explainable, across cr
 
 ### 🛠️ Tech stack
 
--**Languages:** Python · SQL · R · C# · MATLAB
--**ML & DL:** scikit-learn · XGBoost · PyTorch · TensorFlow · Hugging Face Transformers · statsmodels · SHAP
+**Languages:** Python · SQL · R · C# · MATLAB
+\n**ML & DL:** scikit-learn · XGBoost · PyTorch · TensorFlow · Hugging Face Transformers · statsmodels · SHAP
 -**LLMs & apps:** prompt engineering · LLM APIs (OpenAI-compatible / Groq) · Gradio · FastAPI
 -**Big data:** Apache Spark (PySpark) · Hadoop · Hive · NiFi · Kafka
 -**Data & BI:** SQL Server · MongoDB · Neo4j · Power BI
