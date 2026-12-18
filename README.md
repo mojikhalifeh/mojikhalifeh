@@ -16,7 +16,7 @@ I build machine learning models that are accurate **and** explainable: credit sc
 |---|---|---|
 | [**Credit Card Default Prediction**](https://github.com/mojikhalifeh/Credit-Card-Default-Prediction) | Interpretable credit risk modelling in Python | Logistic regression vs LDA, Naive Bayes, kNN and SVM on 30,000 clients · **AUC 0.763** · odds ratios, SHAP · a cost-based threshold that **doubled defaulter recall** |
 | [**Alzheimer's Classification (AIBL)**](https://github.com/mojikhalifeh/AIBL-Alzheimers-Classification) | Clinical data integration and validation in R | Merged 8 clinical datasets · Random Forest with **only 5 of 27 features**: **94.1% accuracy, AUC 0.986** |
-| **EmpathAI** *(in progress, MSc dissertation)* | Deep learning, NLP and LLMs | Fine-tuned BERT emotion detection (**94.35% accuracy**) that steers an LLM to give empathetic, safe replies · AI4Good, UN SDG 3 |
+| **EmpathAI** *(in progress)* | Deep learning, NLP and LLMs | Fine-tuned BERT emotion detection (**94.35% accuracy**) that steers an LLM to give empathetic, safe replies · AI4Good, UN SDG 3 |
 
 ### 🛠️ Tech stack
 
